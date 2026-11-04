@@ -4,24 +4,24 @@ This recipe adapts the traditional Guyanese holiday dish for a 1.2kg venison hau
 
 In a small bowl, whisk together the following ingredients until completely smooth. Set aside.
 
-• 2.5 tablespoons Lyle's Black Treacle
-• 1 tablespoon Worcestershire sauce
-• 0.5 tablespoon dark soy sauce
-• 0.5 tablespoon balsamic vinegar
+- 2.5 tablespoons Lyle's Black Treacle
+- 1 tablespoon Worcestershire sauce
+- 0.5 tablespoon dark soy sauce
+- 0.5 tablespoon balsamic vinegar
 
 ### MAIN INGREDIENTS
 
-• 1.2kg venison haunch, cut into 2cm chunks and patted thoroughly dry with kitchen paper
-• 1 tablespoon vegetable oil (for searing)
-• 1 small brown onion, finely chopped
-• 2 garlic cloves, peeled and bruised with the flat of a knife
-• 1 tablespoon brown sugar
-• 1 large cinnamon stick
-• 1 whole piece of star anise
-• 6 whole cloves
-• 8 to 10 fresh thyme sprigs (tied in a bundle)
-• 1 whole Scotch Bonnet or Wiri Wiri pepper (kept completely whole to manage heat)
-• 400ml to 500ml reduced-salt beef stock (enough to cover or closely cover the meat)
+- 1.2kg venison haunch, cut into 2cm chunks and patted thoroughly dry with kitchen paper
+- 1 tablespoon vegetable oil (for searing)
+- 1 small brown onion, finely chopped
+- 2 garlic cloves, peeled and bruised with the flat of a knife
+- 1 tablespoon brown sugar
+- 1 large cinnamon stick
+- 1 whole piece of star anise
+- 6 whole cloves
+- 8 to 10 fresh thyme sprigs (tied in a bundle)
+- 1 whole Scotch Bonnet or Wiri Wiri pepper (kept completely whole to manage heat)
+- 400ml to 500ml reduced-salt beef stock (enough to cover or closely cover the meat)
 
 ### METHOD
 
